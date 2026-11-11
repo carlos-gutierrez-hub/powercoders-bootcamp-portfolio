@@ -7,7 +7,7 @@ I am an Industrial Engineer transitioning into software development, focused on 
 ## What you'll find here
 
 - **`web/`** — the deployed site: the portfolio at `/` (in progress) and the **Task Tracker dashboard** at `/dashboard/` (Excel → Google Sheet → JSON → static HTML).
-- **`docs/`** — the [PRD](docs/PRD.md) (also in [Español](docs/PRD.es.md)), the [dashboard architecture](docs/dashboard.md) and the [block specs](docs/specs/).
+- **`docs/`** — the [PRD](docs/PRD.md) (also in [Español](docs/PRD.es.md)), the [dashboard architecture](docs/dashboard.md), the [user story mapping](docs/user_story_mapping.md) behind the priorities, and the [block specs](docs/specs/).
 - **`AGENTS.md`** — the working conventions both AI agents follow in this repository.
 - **`roadmap/`** — the preparation roadmap and its starting point: the original Excel dashboard, kept as evidence.
 - The **AI-assisted web portfolio** (in progress) demonstrating the methodology, organisation and problem-solving I will bring to the Bootcamp.
