@@ -12,7 +12,7 @@
 
 ## 1. Purpose (the "why")
 
-Build a portfolio website deployed on Netlify that serves as my introduction for the Powercoders Bootcamp application (Spring 2027). The goal is **not only to show a finished product**, but to demonstrate organisational ability, working methodology and orchestration of AI tools to solve a real problem: managing tasks and habits.
+Build a portfolio website deployed on Netlify that serves as my introduction for the Powercoders Talent Bridge application (Spring 2027). The goal is **not only to show a finished product**, but to demonstrate organisational ability, working methodology and orchestration of AI tools to solve a real problem: managing tasks and habits.
 
 ## 2. Target user and journey
 

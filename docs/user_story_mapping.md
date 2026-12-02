@@ -18,7 +18,7 @@ Zurich tech teams.
 | | |
 |---|---|
 | **Context** | Reads dozens of applications per cycle. Opens links between interviews, often on a laptop, sometimes on a phone in a corridor. |
-| **Real question** | *"Is this person organised, honest about their level, and able to learn fast enough to survive the bootcamp?"* |
+| **Real question** | *"Is this person organised, honest about their level, and able to learn fast enough to survive the program?"* |
 | **Time budget** | **30–60 seconds** for the whole visit (PRD §2), of which ~20 s land on the home screen. |
 | **Signals she is looking for** | Structure · evidence of a method · a real artefact rather than a mockup · a way to make contact without friction. |
 | **What ends the visit** | A broken link, a form that does not work, a claim that cannot be verified, a page that takes seconds to appear on mobile. |
@@ -70,7 +70,7 @@ Status: ✅ shipped · ⬜ deferred to Phase 2 (see §4).
 | 2.1 | As a reviewer, I can move between the five sections without waiting for a page to load. | Every reload is a chance to leave | ✅ | One page, five hash-anchored sections, scroll-spy navigation |
 | 2.2 | As a reviewer, I can read the site **in my language**. | Zurich reality: FR and DE reviewers exist | ✅ | EN · ES · FR · DE, switch is instant and survives a reload |
 | 2.3 | As a reviewer, the site is comfortable in dark or light. | Preference is personal; an unreadable theme is a reason to close | ✅ | Theme follows `prefers-color-scheme`, toggle persists |
-| 2.4 | As a reviewer, I understand the **career change**, not just the portfolio. | Industrial engineer → software is the story being sold | ✅ | About: three cards — engineering mindset, bootcamp track, languages |
+| 2.4 | As a reviewer, I understand the **career change**, not just the portfolio. | Industrial engineer → software is the story being sold | ✅ | About: three cards — engineering mindset, program track, languages |
 | 2.5 | As a reviewer, I can verify the work instead of trusting it. | Evidence is the whole point of this portfolio | ✅ | Projects: links to the live dashboard, the repository, the automation script |
 | 2.6 | As a reviewer, I see a person, not a template. | Professional photo is part of a Swiss application | ✅ | Profile photo (same as CV), 32 KB |
 

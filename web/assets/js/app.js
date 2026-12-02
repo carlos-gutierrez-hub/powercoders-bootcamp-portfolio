@@ -1,6 +1,6 @@
 /**
  * app.js - Main Client Application Logic for Carlos Gutiérrez Portfolio
- * Powercoders Bootcamp (Spring 2027)
+ * Powercoders Talent Bridge (Spring 2027)
  * Features: Dark/Light Theme, Hash Routing & Scroll Spy, Language Selector, Mobile Navigation
  */
 

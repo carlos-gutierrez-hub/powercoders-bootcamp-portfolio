@@ -1,6 +1,6 @@
 /**
  * i18n.js - Multilingual Translation Engine for Carlos Gutiérrez Portfolio
- * Powercoders Bootcamp (Spring 2027)
+ * Powercoders Talent Bridge (Spring 2027)
  * Languages: en (default), es, fr, de
  */
 
@@ -24,7 +24,7 @@
       'nav.lang_select': 'Select language',
       'nav.menu_toggle': 'Toggle navigation menu',
 
-      'hero.eyebrow': 'Powercoders Bootcamp · Spring 2027',
+      'hero.eyebrow': 'Powercoders Talent Bridge · Spring 2027',
       'hero.title': 'Carlos Gutiérrez',
       'hero.subtitle': 'Industrial Engineer transitioning into Software Development',
       'hero.lead': 'Building a transparent, evidence-based preparation journey for the Powercoders application in Zurich. Demonstrating engineering methodology, systematic task tracking, and rapid adoption of web technologies.',
@@ -103,7 +103,7 @@
       'nav.lang_select': 'Seleccionar idioma',
       'nav.menu_toggle': 'Alternar menú de navegación',
 
-      'hero.eyebrow': 'Powercoders Bootcamp · Primavera 2027',
+      'hero.eyebrow': 'Powercoders Talent Bridge · Primavera 2027',
       'hero.title': 'Carlos Gutiérrez',
       'hero.subtitle': 'Ingeniero industrial en transición hacia el desarrollo de software',
       'hero.lead': 'Construyendo un camino de preparación transparente y basado en evidencias para la postulación a Powercoders en Zúrich. Demostrando metodología de ingeniería, seguimiento sistemático y rápida adopción de tecnologías web.',
@@ -182,7 +182,7 @@
       'nav.lang_select': 'Choisir la langue',
       'nav.menu_toggle': 'Basculer le menu de navigation',
 
-      'hero.eyebrow': 'Powercoders Bootcamp · Printemps 2027',
+      'hero.eyebrow': 'Powercoders Talent Bridge · Printemps 2027',
       'hero.title': 'Carlos Gutiérrez',
       'hero.subtitle': 'Ingénieur industriel en transition vers le développement logiciel',
       'hero.lead': 'Construction d’un parcours de préparation transparent et fondé sur des preuves pour la candidature Powercoders à Zurich. Démonstration de la méthodologie d’ingénierie, du suivi méthodique et de l’adoption rapide des technologies web.',
@@ -261,7 +261,7 @@
       'nav.lang_select': 'Sprache auswählen',
       'nav.menu_toggle': 'Navigationsmenü umschalten',
 
-      'hero.eyebrow': 'Powercoders Bootcamp · Frühjahr 2027',
+      'hero.eyebrow': 'Powercoders Talent Bridge · Frühjahr 2027',
       'hero.title': 'Carlos Gutiérrez',
       'hero.subtitle': 'Wirtschaftsingenieur im Übergang zur Softwareentwicklung',
       'hero.lead': 'Aufbau einer transparenten, evidenzbasierten Vorbereitung für die Powercoders-Bewerbung in Zürich. Demonstration von Ingenieurmethodik, systematischem Tracking und schneller Beherrschung moderner Webtechnologien.',
@@ -309,7 +309,7 @@
 
       'contact.eyebrow': 'Kontakt',
       'contact.title': 'Kontakt aufnehmen',
-      'contact.lead': 'Ich bereite mich aktiv auf das Powercoders Frühjahrs-Bootcamp 2027 in Zürich vor und freue mich über technische Fachgespräche, Mentoring oder Kennenlerngespräche.',
+      'contact.lead': 'Ich bereite mich aktiv auf das Powercoders Talent Bridge 2027 in Zürich vor und freue mich über technische Fachgespräche, Mentoring oder Kennenlerngespräche.',
       'contact.name_label': 'Ihr Name',
       'contact.name_placeholder': 'z.B. Max Mustermann',
       'contact.email_label': 'Ihre E-Mail',

@@ -1,6 +1,7 @@
-# Powercoders Bootcamp — Portfolio & Preparation Roadmap
+# Powercoders Talent Bridge — Portfolio & Preparation Roadmap
 
-Welcome to my application portfolio for the **Powercoders Bootcamp (Spring 2027)**.
+Welcome to my application portfolio for the **Powercoders Talent Bridge (Spring 2027)** —
+the Powercoders program formerly called *Bootcamp*.
 
 I am an Industrial Engineer transitioning into software development, focused on process digitalisation, automation and AI-assisted no-code / low-code solutions. This repository documents my preparation journey and hosts the web portfolio that showcases it.
 
@@ -10,7 +11,7 @@ I am an Industrial Engineer transitioning into software development, focused on 
 - **`docs/`** — the [PRD](docs/PRD.md) (also in [Español](docs/PRD.es.md)), the [dashboard architecture](docs/dashboard.md), the [user story mapping](docs/user_story_mapping.md) behind the priorities, and the [block specs](docs/specs/).
 - **`AGENTS.md`** — the working conventions both AI agents follow in this repository.
 - **`roadmap/`** — the preparation roadmap and its starting point: the original Excel dashboard, kept as evidence.
-- The **AI-assisted web portfolio** (in progress) demonstrating the methodology, organisation and problem-solving I will bring to the Bootcamp.
+- The **AI-assisted web portfolio** (in progress) demonstrating the methodology, organisation and problem-solving I will bring to the Talent Bridge.
 
 ## The project
 
@@ -47,7 +48,7 @@ The workbook in `roadmap/` is kept as the historical starting point. `datos.csv`
 | 2 | Theory & Fundamentals | 1 Nov – 30 Dec | 🔄 Ongoing |
 | 3 | Portfolio Construction | 6 – 30 Nov | ⬜ Upcoming |
 | 4 | Professional Profile (CV & LinkedIn) | 20 Oct – 5 Dec | 🔄 Ongoing |
-| 5 | Application | 1 – 5 Dec | ⬜ Upcoming |
+| 5 | Application | 1 Dec 2026 – 5 Jan 2027 | 🔄 Open |
 | 6 | Consolidation & Continued Learning | Dec | ⬜ Upcoming |
 
 ## Stack
@@ -71,7 +72,9 @@ The workbook in `roadmap/` is kept as the historical starting point. `datos.csv`
 - ✅ Task Tracker live on Netlify, reading a Google Sheet through an Apps Script JSON endpoint (9 Nov 2026)
 - ✅ Repository restructured (10 Nov 2026): dashboard moved to `/dashboard/`, portfolio entry point and asset tree in place, `AGENTS.md` and the block specs written
 - 🔄 Portfolio under construction (Nov 2026)
-- 🎯 Application window: 1 – 5 Dec 2026
+- 🎯 Application window: **open until 5 January 2027**
+- 🗓 Selection: testing weeks 8 – 19 Feb 2027 (online, 8–10 h/week)
+- 🗓 Program: Talent Bridge 22 Mar – 25 Jun 2027 (14 weeks, full-time) · internship 6–12 months from summer 2027
 
 ---
 
@@ -80,4 +83,4 @@ The workbook in `roadmap/` is kept as the historical starting point. `datos.csv`
 - LinkedIn: [Carlos Gutiérrez](https://www.linkedin.com/in/carlos-guti%C3%A9rrez-9200681b7/)
 - GitHub: [@carlos-gutierrez-hub](https://github.com/carlos-gutierrez-hub)
 
-*This repository is part of my application to the Powercoders Bootcamp.*
+*This repository is part of my application to the Powercoders Talent Bridge.*

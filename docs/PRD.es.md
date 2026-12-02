@@ -11,7 +11,7 @@
 
 ## 1. Propósito (el "porqué")
 
-Crear un sitio web de portafolio desplegado en Netlify que sirva como carta de presentación para la aplicación al Bootcamp de Powercoders (Spring 2027). El objetivo **no es solo mostrar un producto final**, sino demostrar capacidad de organización, metodología de trabajo y orquestación de herramientas de IA para resolver un problema real: la gestión de tareas y hábitos.
+Crear un sitio web de portafolio desplegado en Netlify que sirva como carta de presentación para la aplicación al Talent Bridge de Powercoders (Spring 2027). El objetivo **no es solo mostrar un producto final**, sino demostrar capacidad de organización, metodología de trabajo y orquestación de herramientas de IA para resolver un problema real: la gestión de tareas y hábitos.
 
 ## 2. Usuario objetivo y recorrido
 
@@ -58,4 +58,4 @@ Crear un sitio web de portafolio desplegado en Netlify que sirva como carta de p
 | 22 nov | Task Tracker Dashboard funcional |
 | 29 nov | MVP completo en 4 idiomas |
 | 30 nov | Desplegado en Netlify |
-| 1–5 dic | **Aplicar a Powercoders** |
+| 1 dic – 5 ene 2027 | **Aplicar al Talent Bridge** |

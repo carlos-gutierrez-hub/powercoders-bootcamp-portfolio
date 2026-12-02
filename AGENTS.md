@@ -7,7 +7,8 @@ Read it before touching anything. If a rule here conflicts with a spec in
 
 ## 1. What this repository is
 
-The portfolio and preparation evidence for the **Powercoders Bootcamp (Spring 2027)**
+The portfolio and preparation evidence for the **Powercoders Talent Bridge (Spring 2027)**
+(the program previously called Bootcamp)
 application, by Carlos Gutiérrez — industrial engineer transitioning into software
 development. It is a deliverable that recruiters will read: the code, the history and the
 documentation are all part of the application.
@@ -119,4 +120,5 @@ cannot be fetched), but always test the real pages over HTTP.
 ## 10. Calendar (non-negotiable)
 
 Dashboard functional **22 Nov 2026** · MVP in 4 languages **29 Nov** · deployed **30 Nov** ·
-application window **1–5 Dec 2026**. If something slips, cut scope — never the date.
+application **open until 5 Jan 2027** · testing weeks **8–19 Feb 2027** ·
+Talent Bridge **22 Mar – 25 Jun 2027**. If something slips, cut scope — never the date.
